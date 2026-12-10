@@ -367,6 +367,22 @@
       }
     }
   ],
+  "https://linked.data.gov.au/def/gswa-mineralization-type": [
+    {
+      "label": "gswa-mineralization-type HTML",
+      "from": "https://linked.data.gov.au/def/gswa-mineralization-type",
+      "to": "https://vocabulary.gswa.kurrawong.ai/object?uri=https://linked.data.gov.au/def/gswa-mineralization-type",
+      "headers": {}
+    },
+    {
+      "label": "gswa-mineralization-type RDF",
+      "from": "https://linked.data.gov.au/def/gswa-mineralization-type",
+      "to": "https://vocabulary.gswa.kurrawong.ai/object?uri=https://linked.data.gov.au/def/gswa-mineralization-type&_mediatype=text/turtle",
+      "headers": {
+        "Accept": "text/turtle"
+      }
+    }
+  ],
   "https://linked.data.gov.au/def/gswa-rock-classification-scheme": [
     {
       "label": "gswa-rock-classification-scheme HTML",
